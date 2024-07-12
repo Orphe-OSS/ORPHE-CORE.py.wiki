@@ -49,3 +49,13 @@ grouped = df.groupby('city')['age'].mean()
 print("\n各都市の年齢の平均:")
 print(grouped)
 ```
+
+example.csv
+```
+name,age,city
+Alice,25,New York
+Bob,30,San Francisco
+Charlie,35,Los Angeles
+David,40,New York
+Eve,22,San Francisco
+```
