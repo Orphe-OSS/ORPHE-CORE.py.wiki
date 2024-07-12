@@ -54,7 +54,7 @@ grouped = df.groupby('city').mean()
 print(grouped)
 ```
 
-### CSVファイルの読み込み
+## CSVファイルの読み込み
 ```python
 import pandas as pd
 
