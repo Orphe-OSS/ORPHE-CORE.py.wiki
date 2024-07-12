@@ -14,6 +14,29 @@ data = {
     'city': ['New York', 'San Francisco', 'Los Angeles']
 }
 
+
+### Pandasを利用したCSVの読み込み
+```python
+import pandas as pd
+
+# CSVファイルを読み込む
+df = pd.read_csv('example.csv')
+
+# データフレームの最初の5行を表示
+print("DataFrameの最初の5行:")
+print(df.head())
+
+# age列の値が30以上の行をフィルタリング
+adults = df[df['age'] >= 30]
+print("\nage列の値が30以上の行:")
+print(adults)
+
+# city列でグループ化し、各グループの年齢の平均を計算
+grouped = df.groupby('city')['age'].mean()
+print("\n各都市の年齢の平均:")
+print(grouped)
+```
+
 df = pd.DataFrame(data)
 
 # データの表示
@@ -26,4 +49,14 @@ print(adults)
 # グルーピングと集計
 grouped = df.groupby('city').mean()
 print(grouped)
+```
+
+サンプルCSV
+```
+name,age,city
+Alice,25,New York
+Bob,30,San Francisco
+Charlie,35,Los Angeles
+David,40,New York
+Eve,22,San Francisco
 ```
