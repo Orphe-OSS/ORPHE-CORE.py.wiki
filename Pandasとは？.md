@@ -4,7 +4,7 @@ Pandasは、Pythonプログラミング言語でデータ解析とデータ操�
 Pandasの名前の由来は、「パネルデータ」（panel data）と「Pythonデータ解析ライブラリ」（Python data analysis library）の組み合わせから来ています。この名称は、Pandasが構造化データを操作し、解析するための強力なツールセットを提供することを示しています。
 
 ### Pandasの簡単な使い方
-```
+```python
 import pandas as pd
 
 # データフレームの作成
@@ -14,9 +14,22 @@ data = {
     'city': ['New York', 'San Francisco', 'Los Angeles']
 }
 
+df = pd.DataFrame(data)
 
-### Pandasを利用したCSVの読み込み
+# データの表示
+print(df)
+
+# データのフィルタリング
+adults = df[df['age'] >= 30]
+print(adults)
+
+# グルーピングと集計
+grouped = df.groupby('city').mean()
+print(grouped)
 ```
+
+### CSVファイルの読み込み
+```python
 import pandas as pd
 
 # CSVファイルを読み込む
@@ -35,28 +48,4 @@ print(adults)
 grouped = df.groupby('city')['age'].mean()
 print("\n各都市の年齢の平均:")
 print(grouped)
-```
-
-df = pd.DataFrame(data)
-
-# データの表示
-print(df)
-
-# データのフィルタリング
-adults = df[df['age'] >= 30]
-print(adults)
-
-# グルーピングと集計
-grouped = df.groupby('city').mean()
-print(grouped)
-```
-
-サンプルCSV
-```
-name,age,city
-Alice,25,New York
-Bob,30,San Francisco
-Charlie,35,Los Angeles
-David,40,New York
-Eve,22,San Francisco
 ```
