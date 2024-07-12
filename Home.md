@@ -1,1 +1,1 @@
-Welcome to the ORPHE-CORE.py wiki!
+このwikiではORPHE COREモジュールを通じてPythonを用いたデータサイエンスの入門を学ぶことを目的としています。
