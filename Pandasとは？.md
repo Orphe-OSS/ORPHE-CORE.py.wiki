@@ -16,7 +16,7 @@ data = {
 
 
 ### Pandasを利用したCSVの読み込み
-```python
+```
 import pandas as pd
 
 # CSVファイルを読み込む
