@@ -2,7 +2,7 @@
 
 00. [環境構築](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/00.%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
 01. [基本ライブラリ， Matplotlib, Pandas, Numpyの入門](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/01.%E5%9F%BA%E6%9C%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA)
-02. データを生成してグラフを描画する
+02. [データを生成してグラフを描画する](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki#:~:text=01.%E5%9F%BA%E6%9C%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA-,02.%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E7%94%9F%E6%88%90%E3%81%97%E3%81%A6%E3%82%B0%E3%83%A9%E3%83%95%E3%82%92%E6%8F%8F%E7%94%BB%E3%81%99%E3%82%8B,-%E7%95%AA%E5%A4%96%E7%B7%A8.%20OSC)
 03. CSVデータからグラフを描画する
 04. tensorflowのインストール
 05. 深層学習で最低限知っておきたいこと
