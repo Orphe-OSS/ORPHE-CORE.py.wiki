@@ -1,4 +1,7 @@
-## ORPHEコアでデータサイエンス入門
+## ORPHE CORE入門
+ORPHE-CORE.pyの環境構築に関しては [githubのREADME](https://github.com/Orphe-OSS/ORPHE-CORE.py)を、ライブラリの詳細については[APIドキュメント](https://orphe-oss.github.io/ORPHE-CORE.py/api/orphe_core.html)を参照してください。
+
+## データサイエンス入門
 ORPHE-CORE.py を通じてデータサイエンス入門を学習します。対象とするOSはmacOSです．教材は以下の流れで進んでいきます．
 
 00. [環境構築](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/00.%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
