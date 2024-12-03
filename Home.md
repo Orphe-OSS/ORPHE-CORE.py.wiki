@@ -1,3 +1,5 @@
+このページではORPHE-CORE.pyを利用したデータサイエンス入門やケーススタディを記載していきます。
+
 ## ORPHE-CORE.pyを始める
 まずは[githubのREADME](https://github.com/Orphe-OSS/ORPHE-CORE.py)を参照してください。ライブラリの詳細については[APIドキュメント](https://orphe-oss.github.io/ORPHE-CORE.py/api/orphe_core.html)を参照してください。
 
