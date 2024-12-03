@@ -3,7 +3,7 @@
 ## ORPHE-CORE.pyを始める
 もしあなたがまだORPHE-CORE.pyのリポジトリにあるREADMEを読んでいなければ、まずそこから始めてください。ORPHE-CORE.pyを動作させるために必要な情報や事例の情報が記載されています。手元でコアモジュールに接続してセンサデータが取得できるように準備しておきましょう。
  * [githubのREADME](https://github.com/Orphe-OSS/ORPHE-CORE.py)
- * [ORPHE-CORE.py APIドキュメント](https://orphe-oss.github.io/ORPHE-CORE.py/api/orphe_core.html)を参照してください。
+ * [ORPHE-CORE.py APIドキュメント](https://orphe-oss.github.io/ORPHE-CORE.py/api/orphe_core.html)
 
 ## データサイエンス入門
 ORPHE-CORE.py を通じてデータサイエンス入門を学習します。対象とするOSはmacOSです．教材は以下の流れで進んでいきます．
