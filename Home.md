@@ -8,7 +8,7 @@ ORPHE-CORE.py を通じてデータサイエンス入門を学習します。対
 01. [基本ライブラリ， Matplotlib, Pandas, Numpyの入門](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/01.%E5%9F%BA%E6%9C%AC%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA)
 02. [データを生成してグラフを描画する](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/02.%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E7%94%9F%E6%88%90%E3%81%97%E3%81%A6%E3%82%B0%E3%83%A9%E3%83%95%E3%82%92%E6%8F%8F%E7%94%BB%E3%81%99%E3%82%8B)
 03. [CSVデータからグラフを描画する](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/03.CSV%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E3%82%B0%E3%83%A9%E3%83%95%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
-04. ニューラルネットの基礎知識
+04. [ニューラルネットの基礎知識(https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/04.%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%81%AE%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98)
 05. [tensorflowのインストール](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/05.tensorflow%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 06. データを先読みしてみよう
 
