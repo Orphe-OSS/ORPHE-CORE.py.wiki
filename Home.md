@@ -14,5 +14,5 @@ ORPHE-CORE.py を通じてデータサイエンス入門を学習します。対
 
 ## OSCでアプリケーション連携
 コアモジュールをpythonやjs以外の様々な開発プラットフォームで利用したい場合、それぞれの開発プラットフォームやIDE、言語に合わせてライブラリを記述するのはあまり現実的とは言えません。そこでこではOSC通信を利用することで様々な開発プラットフォームで手軽にコアモジュールの値を取得することを目指します。
-* [UNITYでOSC](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki#:~:text=touchDesigner%E3%81%A7OSC-,UNITY%E3%81%A7OSC,-Add%20a%20custom)
+* [UNITYでOSC](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/UNITY%E3%81%A7OSC)
 * [touchDesignerでOSC](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/touchDesigner%E3%81%A7OSC)
