@@ -16,7 +16,7 @@ ORPHE-CORE.py を通じてデータサイエンス入門を学習します。せ
 05. [tensorflowのインストール](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/05.tensorflow%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 06. [時系列データの予測（サイン波編）](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/06.%E6%99%82%E7%B3%BB%E5%88%97%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BA%88%E6%B8%AC%EF%BC%88%E3%82%B5%E3%82%A4%E3%83%B3%E6%B3%A2%E7%B7%A8%EF%BC%89)
 07. [時系列データの予測（CSV編）](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/07.%E6%99%82%E7%B3%BB%E5%88%97%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BA%88%E6%B8%AC%EF%BC%88CSV%E7%B7%A8%EF%BC%89)
-08. [時系列データの予測（リアルタイム編）[]
+08. [時系列データの予測（リアルタイム編）]()
 
 ## OSCでアプリケーション連携
 コアモジュールをpythonやjs以外の様々な開発プラットフォームで利用したい場合、それぞれの開発プラットフォームやIDE、言語に合わせてライブラリを記述するのはあまり現実的とは言えません。そこでこではOSC通信を利用することで様々な開発プラットフォームで手軽にコアモジュールの値を取得することを目指します。
