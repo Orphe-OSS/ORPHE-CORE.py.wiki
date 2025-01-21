@@ -14,7 +14,7 @@ ORPHE-CORE.py を通じてデータサイエンス入門を学習します。せ
 03. [CSVデータからグラフを描画する](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/03.CSV%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E3%82%B0%E3%83%A9%E3%83%95%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
 04. [ニューラルネットの基礎知識](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/04.%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%81%AE%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98)
 05. [tensorflowのインストール](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/05.tensorflow%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
-06. [時系列データの予測（サイン波編）](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/06.%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%85%88%E8%AA%AD%E3%81%BF%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86%EF%BC%88%E3%82%B5%E3%82%A4%E3%83%B3%E6%B3%A2%E7%B7%A8%EF%BC%89)
+06. [時系列データの予測（サイン波編）](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/06.%E6%99%82%E7%B3%BB%E5%88%97%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BA%88%E6%B8%AC%EF%BC%88%E3%82%B5%E3%82%A4%E3%83%B3%E6%B3%A2%E7%B7%A8%EF%BC%89)
 07. [時系列データの予測（CSV編）](https://github.com/Orphe-OSS/ORPHE-CORE.py/wiki/07.%E6%99%82%E7%B3%BB%E5%88%97%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BA%88%E6%B8%AC%EF%BC%88CSV%E7%B7%A8%EF%BC%89)
 
 ## OSCでアプリケーション連携
